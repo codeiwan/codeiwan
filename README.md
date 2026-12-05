@@ -22,7 +22,7 @@ AI 기술을 실제 서비스에 적용하는 과정과 소프트웨어의
 - Developer Tools & Automation
 
 ### Tech Stack
-
+| | |
 | :--- | :--- |
 | **Languages** | Python, Java, SQL |
 | **Backend** | FastAPI, Spring Boot |
