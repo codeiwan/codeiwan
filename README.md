@@ -1,30 +1,32 @@
-# Iwan Park
+# 박이완 | Iwan Park
 
-**Software Engineer · Backend & Applied AI**
+**Software Engineer**
 
-I work primarily with Python and Java, building software
-with a focus on backend systems and applied AI.
+Python과 Java를 기반으로 소프트웨어를 개발합니다.
 
-My recent work involves LLM-based applications, real-time
-AI interfaces, and automated code analysis. I'm also
-interested in software architecture, system performance,
-and developer tooling.
+스타트업에서 AI 서비스 개발 업무를 경험했으며,
+AI 기술을 실제 서비스에 적용하는 과정과 소프트웨어의
+구조 및 성능을 개선하는 일에 관심이 있습니다.
 
-## What I'm working on
+### Experience
 
-- **SCV** — Design-aware security analysis using LLMs
-  and source code.
-- **AlgoCoach** — Interactive AI-assisted algorithm coaching.
-- **[Wallet Service](https://github.com/codeiwan/onion-hexagonal-wallet-service)** — Exploring domain-driven design and application architecture with Spring Boot.
+- AI Software Developer at a startup
+- SK AI Leader Academy (SKALA) 4기, 2026
+- Samsung SW Academy For Youth (SSAFY) 10기, 2023 – 2024
 
-## Areas of interest
+### Technical Interests
 
-Backend Engineering / LLM Systems / Software Architecture / Developer Tools
+- Backend Engineering & Software Architecture
+- LLM Applications & Evaluation
+- Data Engineering
+- Developer Tools & Automation
 
-## Background
+### Tech Stack
 
-Previously worked on AI applications at a software startup.
+| :--- | :--- |
+| **Languages** | Python, Java, SQL |
+| **Backend** | FastAPI, Spring Boot |
+| **AI & Data** | PyTorch, LangGraph, Spring AI |
+| **Infrastructure** | Docker, Linux, Kubernetes |
 
-SSAFY (10th cohort) · SKALA (4th cohort)
-
-[Email](mailto:pewlv7976@gmail.com)
+[Email](mailto:pewlv7976@gmail.com) · [solved.ac](https://solved.ac/profile/ssafyiwan)
